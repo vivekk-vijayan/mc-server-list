@@ -1,0 +1,2 @@
+# mc-server-list
+Hmmm
